@@ -14,3 +14,40 @@ section{padding:25px 0;border-top:1px solid #cfddd0}section:first-child{padding-
 @media(max-width:760px){.layout{display:flex;flex-direction:column;gap:10px;padding:30px 0}aside{width:100%}.scene div{max-width:100%}.scene{border-radius:18px}header{padding:10px 0}.logo{gap:5px;font-size:1.1rem}.logo img{width:34px;height:34px}summary{font-size:.875rem}}
 
 nav{max-height:min(65vh,30rem);overflow:auto}nav a{min-height:44px}header .logo{min-width:0}header details{flex-shrink:0}aside a{max-width:100%;overflow-wrap:anywhere}summary{min-height:44px}h1{hyphens:auto}@media(max-width:370px){header .logo{font-size:1rem}header{gap:6px}}
+
+/* Support pages only. Keep the language picker and the privacy pages independent. */
+.support-scene{display:grid;grid-template-columns:minmax(0,1fr) minmax(15rem,32%);align-items:center;gap:clamp(18px,3vw,40px)}
+.support-scene .help-heading,.support-scene .store-option{max-width:100%;min-width:0}
+.support-scene h1{margin-bottom:12px}
+.help-links{display:flex;align-items:center;flex-wrap:wrap;column-gap:22px}
+.help-links a{display:inline-flex;align-items:center;min-height:44px;max-width:100%;line-height:1.35}
+.support-scene .store-option{display:flex;flex-direction:column;align-items:flex-start;padding:20px;border-radius:19px;background:#07362ef2;border:1px solid #ffffff3d}
+.support-scene .product-link{display:inline-flex;justify-content:center;align-items:center;gap:9px;min-height:48px;max-width:100%;background:#ffe2a5;color:#113e35;border-radius:13px;padding:12px 17px;text-decoration:none;text-align:center;font-size:1rem;line-height:1.25;font-weight:700}
+.product-link svg{flex:none}
+.support-scene .product-link:hover{background:#fff1cd}
+.store-option small{display:block;color:#f7f6ec;margin-top:11px;font-size:.91rem;line-height:1.46;text-wrap:pretty}
+.support-scene a:focus-visible{outline:3px solid #fff7df;outline-offset:3px}
+#contact{scroll-margin-block:24px}
+#contact:focus-visible{outline:3px solid #156854;outline-offset:3px}
+@media(max-width:970px){
+ .support-scene{grid-template-columns:minmax(0,1fr) minmax(14rem,36%);padding:clamp(22px,4vw,38px)}
+ .support-scene .store-option{padding:16px}
+ .support-scene .product-link{padding-inline:13px}
+}
+@media(max-width:760px){
+ .support-scene{grid-template-columns:minmax(0,1fr);gap:16px}
+ .support-scene h1{margin-bottom:5px}
+ .support-scene .store-option{padding:15px 0 0;background:none;border:0;border-radius:0;border-top:1px solid #ffffff54}
+ .support-scene{background-image:linear-gradient(90deg,#083b34f7,#0d3c33cf 65%,#0b352dc2),url("lotus.jpg")}
+ .help-links{column-gap:18px}
+ .store-option small{margin-top:9px}
+}
+article p.form-backup{margin-top:5px}
+.form-backup a{display:inline-flex;align-items:center;min-height:44px;line-height:1.5;max-width:100%;overflow-wrap:anywhere}
+/* 1.2.1 */
+.logo img{border-radius:24%}
+#feedback{scroll-margin:20px}
+#feedback label{display:block;font-weight:700;margin-top:1em}
+#message{display:block;width:100%;box-sizing:border-box;resize:vertical;font:inherit;padding:12px;border:1px solid #73968b;border-radius:12px;background:#fff;color:#07352d;margin:8px 0 12px}
+#draft{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:24px;text-decoration:none;color:#fffbef;background:#095345;font-weight:700}
+#draft:hover,#draft:focus-visible{background:#052e29}
